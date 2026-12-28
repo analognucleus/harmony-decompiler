@@ -125,6 +125,7 @@ back something it cannot check.
 | `compose525.py` | **the library**: read devices, activities and what they do; add, rekey, rename, move and delete devices; add, edit, move and delete activities; power states; waits. Arch 9: the 525, and the 515 and 555 (FORMAT 5ai) |
 | `verify_compose525.py` | every operation on the 525 sample and on the composed config the remote ran |
 | `verify_500_series.py` | the same reader and composer on the 515 and 555 samples |
+| `build_510.py` | a Harmony 510 config from your backup and a plan file (`build_510.example.json`): new devices, reused devices, power, activities, never a device deleted. [`../docs/HARMONY-510.md`](../docs/HARMONY-510.md) is the recipe |
 | `build_arch9_glyphs.py` | builds `arch9_glyphs.json`, which character each glyph's pixels draw, per typeface |
 | `flipper_ir.py` | Flipper-IRDB files as commands, and `known_presses`: how the remote already sends a protocol |
 | `irdb.py` | irdb CSV files as the same signals |

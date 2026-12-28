@@ -35,6 +35,11 @@ and changed the same way, checked against a sample, never written to a real one.
 A 555 is read; the one sample is empty, so nothing can be added to it yet
 (FORMAT 5ai).
 
+**The Harmony 510** (skin 68) has been written with Concordance and works:
+new devices, power, an activity. Deleting a device froze it, so it is set up
+by reusing old devices instead. The recipe, and the way back from a frozen
+remote, are in [HARMONY-510.md](docs/HARMONY-510.md).
+
 **The format** decompiles to JSON and compiles back byte for byte on every arch
 8 and arch 9 sample here, and a length change relinks every pointer the
 decompiler knows. What every section, instruction and infrared record means is
@@ -128,6 +133,7 @@ web/                    the page: read, try, change and write a remote
 tools/                  the decompiler, the composer, the checks (read-only)
 docs/FORMAT.md          everything known about the format, with the evidence
 docs/OPEN-QUESTIONS.md  what is not known, and what would answer it
+docs/HARMONY-510.md     setting up a Harmony 510 with your own devices
 docs/BUTTON-LAYOUT.md   the 525's buttons as Logitech documents them
 samples/harmony525/     the author's 525, as read and as composed
 samples/harmony515/     a 515, and samples/harmony555/ an empty 555

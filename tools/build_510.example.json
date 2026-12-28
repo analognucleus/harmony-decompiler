@@ -1,0 +1,49 @@
+{
+  "_about": "Example plan for build_510.py. The devices are made up: replace the names, the codes and the old device's name with your own. See docs/HARMONY-510.md.",
+
+  "delete_activities": "all",
+
+  "devices": [
+    {
+      "name": "Den TV",
+      "ir_file": "my-codes/Den_TV.ir",
+      "keys": {
+        "VolumeUp": "Vol_up", "VolumeDown": "Vol_dn", "Mute": "Mute",
+        "ChannelUp": "Ch_next", "ChannelDown": "Ch_prev",
+        "Up": "Up", "Down": "Down", "Left": "Left", "Right": "Right", "OK": "Ok",
+        "Menu": "Home", "Exit": "Back", "Info": "Info", "Guide": "Guide",
+        "Play": "Play", "Pause": "Pause", "Stop": "Stop",
+        "Rewind": "Rewind", "FastForward": "Fast_fwd",
+        "0": "0", "1": "1", "2": "2", "3": "3", "4": "4",
+        "5": "5", "6": "6", "7": "7", "8": "8", "9": "9"
+      },
+      "lcd": [
+        [["INPUT", "Input"], ["HDMI 1", "Hdmi_1"], ["HDMI 2", "Hdmi_2"], ["SETTINGS", "Settings"]],
+        [["POWER ON", "Power_on"], ["POWER OFF", "Power_off"], ["SLEEP", "Sleep"], null]
+      ],
+      "power": {"on": "Power_on", "off": "Power_off", "delay_tenths": 50},
+      "place": [0, 0]
+    },
+    {
+      "name": "Soundbar",
+      "reuse": "DVD",
+      "signals": {
+        "Power": {"protocol": "NEC", "address": "0x02", "command": "0x1A"},
+        "Vol_up": {"protocol": "NEC", "address": "0x02", "command": "0x10"},
+        "Vol_dn": {"protocol": "NEC", "address": "0x02", "command": "0x11"},
+        "Mute": {"protocol": "NEC", "address": "0x02", "command": "0x12"},
+        "Bluetooth": {"pronto": "0000 006D 0022 0002 0157 00AC 0015 0016 0015 0016 0015 0041 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0041 0015 0041 0015 0016 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0016 0015 0016 0015 0016 0015 0016 0015 0041 0015 0016 0015 0016 0015 0016 0015 0041 0015 0041 0015 0041 0015 0041 0015 0016 0015 0041 0015 0041 0015 0041 0015 0622 0157 0056 0015 0E94"}
+      },
+      "keys": {"VolumeUp": "Vol_up", "VolumeDown": "Vol_dn", "Mute": "Mute"},
+      "lcd": [
+        [["POWER", "Power"], ["BLUETOOTH", "Bluetooth"], null, null]
+      ],
+      "power": {"toggle": "Power", "delay_tenths": 20},
+      "place": [0, 1]
+    }
+  ],
+
+  "activities": [
+    {"name": "Watch TV", "on": ["Den TV"], "show": "Den TV", "place": [0, 0]}
+  ]
+}
